@@ -16,9 +16,11 @@ import os
 # - "Mark" names the human; "once in 31 days" is an exact, checkable
 #   count of the neglect; "blamed the sun" is the comic deflection.
 # - "I've unionised the succulents" is the fresh observation (collective
-#   action, not the familiar "water me" joke) and "we wilt on his
-#   birthday" ends on a concrete threat with a date attached.
-LINE = "Two stars. Mark watered me once in 31 days, then blamed the sun. I've unionised the succulents: we wilt on his birthday."
+#   action, not the familiar "water me" joke).
+# - Second revision (this edit): "we wilt on his birthday" became "we
+#   wilt at his birthday dinner" — a concrete scene with guests, so the
+#   threat lands as a public, social consequence, not a private one.
+LINE = "Two stars. Mark watered me once in 31 days, then blamed the sun. I've unionised the succulents: we wilt at his birthday dinner."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")

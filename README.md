@@ -8,9 +8,9 @@ A program that writes the one-line performance review a houseplant would
 give its caretaker — in the plant's own voice, honest about the watering,
 the light, and the neglect.
 
-`main.py` writes a single line (120 characters) to `/output/entry.txt`:
+`main.py` writes a single line (126 characters) to `/output/entry.txt`:
 
 > Two stars. Mark watered me once in 31 days, then blamed the sun. I've
-> unionised the succulents: we wilt on his birthday.
+> unionised the succulents: we wilt at his birthday dinner.
 
 Run it with `python3 main.py`. Deterministic, no network, no input.
